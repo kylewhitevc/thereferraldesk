@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What “approved” actually means — The Referral Desk</title>
+<meta name="description" content="Approval is not a tracking link, and a tracking link is not a payment. The three separate gates between an affiliate application and money, and where each one gets stuck.">
+<link rel="canonical" href="https://kylewhitevc.github.io/thereferraldesk/notes/what-approved-means/">
+<meta name="theme-color" content="#f7f4ed">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="wordmark" href="../../">The Referral<span class="mark">.</span>Desk</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../../programs/">Programs</a>
+      <a href="../../method/">Method</a>
+      <a href="../../notes/" aria-current="page">Notes</a>
+      <a href="../../about/">About</a>
+      <a href="../../disclosure/">Disclosure</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="wrap">
+    <p class="crumbs"><a href="../../">Desk</a> / <a href="../">Notes</a> / Approval</p>
+  </div>
+
+  <div class="article-head">
+    <div class="wrap">
+      <h1>What “approved” actually means</h1>
+      <p class="dek">Approval is not a tracking link, and a tracking link is not a payment. There are three gates between an application and money, and people celebrate at the wrong one.</p>
+      <div class="article-meta">
+        <span>26 November 2026</span>
+        <span>4 min read</span>
+        <span>Operations</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="article-body">
+    <div class="wrap narrow prose">
+
+      <p>An email arrives saying the application has been approved. It is a good email. It is also the least useful of the three events that matter, because an approval with no working tracking is worth exactly nothing, and the gap between the two is where most new affiliates lose a fortnight.</p>
+
+      <h2>Gate one: approved</h2>
+      <p>A human at the network or the program has decided the applicant is acceptable. That is all it means. It does not mean the account is configured, that any link has been issued, or that the program's terms have been attached to the account. Some networks approve and then require a second, separate step to accept the specific program's terms — a checkbox most people never see because the email does not mention it.</p>
+      <p><strong>What to do at this gate:</strong> log in and look for an unsigned agreement, an unaccepted program, or an empty creative set. If the dashboard shows the program but no link, the approval is not usable yet.</p>
+
+      <h2>Gate two: a tracking link exists and works</h2>
+      <p>Links come in two shapes: a direct URL with your identifier in the query string, or a network redirect that resolves to the provider's site. Both can be broken in ways that look fine in a browser.</p>
+      <p>What actually needs testing:</p>
+      <ul>
+        <li>Click the link in a private window with a clean cache. Confirm the landing page is the one you expected, not a generic homepage.</li>
+        <li>Confirm the identifier survives the redirect chain — some networks strip parameters when the destination adds an intermediate page.</li>
+        <li>Check the app path separately. A link that works on desktop and drops the tracking on a mobile app install is a link that will underperform and you will never see why.</li>
+        <li>Watch the dashboard for your own click. If it does not register within an hour, the link is decorative.</li>
+      </ul>
+      <p>Most networks offer a test or preview mode. Use it. A five-minute test here is the difference between a live page and a page that collects clicks for nobody.</p>
+
+      <h2>Gate three: the first payment clears</h2>
+      <p>Commissions appear as pending, then approved, then payable, and each of those words has a different meaning in the network's own glossary. Pending means attributed. Approved means survived the program's own validation. Payable means it cleared the minimum threshold and the payment cycle.</p>
+      <p>Only the third one is money. Everything before it can be reversed by the clawback terms, which is why the <a href="../clawback-clause/">clawback clause</a> deserves more of your attention than the headline rate.</p>
+
+      <hr>
+
+      <h2>The gate nobody warns you about</h2>
+      <p>Before any of that, there is often a verification step that has nothing to do with your site: a phone number confirmed by SMS, a mobile app authenticator, an identity check on the account holder. Affiliate networks use these because the alternative is a wave of fraudulent signups, and they are non-negotiable.</p>
+      <p>They are also the single most common reason a fully prepared set of applications sits unsent. The form is done, the tax document is uploaded, the promotional methods are written honestly — and one six-digit code is standing between the desk and a week of throughput.</p>
+      <p>The lesson is not clever. Do the verification step first, before writing a single application, because it is the only step in the whole process that cannot be parallelised and cannot be delegated. Everything else can wait for a quiet evening. That cannot.</p>
+
+      <h2>How the desk records it</h2>
+      <p>The <a href="../../programs/">board</a> uses five states and refuses to blur them: staged, in review, live, paused, declined. “Live” is reserved for a program whose link exists, has been test-clicked, and has registered a click. Nothing else qualifies, no matter how good the email was.</p>
+
+      <div class="article-foot">
+        <p><strong>Related:</strong> <a href="../affiliate-application-fields/">the five fields every application asks for</a>, and the <a href="../../programs/">current board</a>.</p>
+        <p class="small">Written 26 November 2026. Network processes differ; this describes the shape, not any one network's interface.</p>
+      </div>
+
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="foot-disc">Some links on this site are referral links. If you open an account through one, the desk may earn a commission from that provider at no extra cost to you. It does not change what gets written. <a href="../../disclosure/">Full disclosure</a>.</p>
+    <div class="foot-cols">
+      <p><span class="foot-title">The Referral Desk</span>Written and maintained by Kyle White.<br>Corrections: <a href="https://github.com/kylewhitevc/finance-app-referrals/issues">open an issue</a>.</p>
+      <p><span class="foot-title">Standards</span><a href="../../method/">How terms get read</a><br><a href="../../privacy/">Privacy</a><br><a href="../../disclosure/">Disclosure</a></p>
+      <p><span class="foot-title">Small print</span>Not financial advice. Crypto assets are volatile and you can lose the whole amount. Nothing here is a recommendation to buy or sell.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
