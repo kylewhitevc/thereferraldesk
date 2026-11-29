@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Referral Desk — finance apps, read like a contract</title>
-<meta name="description" content="An independent desk that reads the terms behind finance-app referral programs and writes down what they actually require: the qualifying action, the holding period, the clawback. Eight programs, dated reads, no invented numbers.">
+<title>The Referral Desk — referral terms, read to the clause</title>
+<meta name="description" content="Eight finance-app referral programs, each read to the clause that decides payment: the qualifying action, the funding clock, the hold, the clawback. Dated and sourced.">
 <link rel="canonical" href="https://kylewhitevc.github.io/thereferraldesk/">
-<meta name="theme-color" content="#f7f4ed">
+<meta name="theme-color" content="#f5f2ea">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -31,16 +31,25 @@
 <main id="main">
 
   <div class="hero">
-    <div class="wrap">
-      <p class="eyebrow"><span class="num">Est. 2026</span> Independent referral desk · no paid placement</p>
-      <h1>Finance apps, read like a contract.</h1>
-      <p class="lede">Most referral pages tell you what an app pays. This one tells you what the terms require before it pays — the qualifying action, the holding period, the funding minimum, the clause that voids the rest.</p>
-      <div class="hero-meta">
-        <span>Programs tracked<b>8</b></span>
-        <span>Tracked links live<b>0</b></span>
-        <span>Terms read end to end<b>0</b></span>
-        <span>Last updated<b>29 Nov 2026</b></span>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><span class="num">Est. 2026</span> Independent referral desk</p>
+        <h1>Referral terms, read to the clause that pays.</h1>
+        <p class="lede">Most referral pages lead with the amount. The amount is the last thing that decides whether anyone is paid. This desk writes down the four that come first: the qualifying action, the funding clock, the hold, and the clause that can take the money back.</p>
+        <p class="hero-actions">
+          <a class="btn btn-solid" href="programs/">The program board</a>
+          <a class="btn" href="method/">How a term gets read</a>
+        </p>
       </div>
+
+      <aside class="status-card" aria-label="Desk status">
+        <p class="status-head">Desk status <span>29 Nov 2026</span></p>
+        <div class="status-row"><span>Programs on the board</span><b>8</b></div>
+        <div class="status-row"><span>Approved</span><b>0</b></div>
+        <div class="status-row"><span>Tracked links live</span><b>0</b></div>
+        <div class="status-row"><span>Terms read end to end</span><b>0</b></div>
+        <p class="status-note">No program has approved this desk, so nothing on the site is earning. The day a link goes live it is marked, dated, and disclosed before the first click.</p>
+      </aside>
     </div>
   </div>
 
@@ -54,18 +63,19 @@
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2>The queue</h2>
-        <p class="aside">Eight programs mapped. Applications are written and waiting on one verification step. No tracking link goes live until a program says yes in writing.</p>
+        <p class="section-num">01 / The board</p>
+        <h2>Five rows, and what each one turns on.</h2>
+        <p class="aside">Eight programs are mapped. The five below are the ones worth reading first, each with the clause that decides whether the referral pays at all.</p>
       </div>
 
       <div class="table-scroll">
         <table>
-          <caption class="small" style="text-align:left;padding-bottom:12px;">Every program the desk is working, and the clause that decides whether it pays.</caption>
+          <caption class="small" style="text-align:left;padding-bottom:12px;">Every row carries its real status. Nothing is marked as approved that has not been approved in writing.</caption>
           <thead>
             <tr>
               <th scope="col">Program</th>
-              <th scope="col">Referral status</th>
-              <th scope="col">Read this clause first</th>
+              <th scope="col">Status</th>
+              <th scope="col">Read this first</th>
               <th scope="col">Why it is on the board</th>
             </tr>
           </thead>
@@ -73,70 +83,72 @@
             <tr>
               <th scope="row"><a href="programs/#coinjar">CoinJar</a><span class="cat">Crypto exchange, Australia</span></th>
               <td data-label="Status"><span class="pill pill-review">In review</span></td>
-              <td data-label="Read first">Revenue-share basis and reporting cadence</td>
-              <td data-label="Why">The only program where a share of revenue is already on the table instead of a flat rate.</td>
+              <td data-label="Read this first">What the revenue share is calculated on, and how often it is reported.</td>
+              <td data-label="Why">The one program offering a share of revenue rather than a flat fee, which changes what a good referral is worth.</td>
             </tr>
             <tr>
               <th scope="row"><a href="programs/#coinbase">Coinbase</a><span class="cat">Crypto exchange</span></th>
               <td data-label="Status"><span class="pill">Staged</span></td>
-              <td data-label="Read first">First trade or first deposit</td>
-              <td data-label="Why">The highest referral volume of the eight, which makes the differences worth writing down.</td>
+              <td data-label="Read this first">Whether the qualifying action is a first trade or a first deposit.</td>
+              <td data-label="Why">The highest-volume program here, so its fine print is the most expensive one to get wrong.</td>
             </tr>
             <tr>
               <th scope="row"><a href="programs/#kraken">Kraken</a><span class="cat">Crypto exchange</span></th>
               <td data-label="Status"><span class="pill">Staged</span></td>
-              <td data-label="Read first">Holding period before a referral counts</td>
-              <td data-label="Why">A published structure clearer than most. The right first row to compare against.</td>
+              <td data-label="Read this first">The holding period before a referral counts.</td>
+              <td data-label="Why">Publishes its structure more clearly than most, which makes it the row to measure the others against.</td>
             </tr>
             <tr>
               <th scope="row"><a href="programs/#webull">Webull</a><span class="cat">Brokerage</span></th>
               <td data-label="Status"><span class="pill">Staged</span></td>
-              <td data-label="Read first">Deposit tiers and the window to hit them</td>
-              <td data-label="Why">Tiered referrals are the clearest case of a page a comparison table cannot explain properly.</td>
+              <td data-label="Read this first">Deposit tiers, and the window to reach each one.</td>
+              <td data-label="Why">Tiered payouts are where a comparison table stops being able to explain the offer.</td>
             </tr>
             <tr>
               <th scope="row"><a href="programs/#sofi">SoFi</a><span class="cat">Consumer finance</span></th>
               <td data-label="Status"><span class="pill">Staged</span></td>
-              <td data-label="Read first">Which account types actually qualify</td>
-              <td data-label="Why">One consumer-finance program keeps a crypto-heavy queue honest.</td>
+              <td data-label="Read this first">Which account types actually qualify.</td>
+              <td data-label="Why">Keeps a queue that is mostly crypto honest about consumer banking.</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <p class="legend"><a href="programs/">All eight programs, with what each status means →</a></p>
+      <p class="legend"><a href="programs/">All eight programs, and what each status means →</a></p>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2>What the desk does that a comparison table cannot</h2>
+        <p class="section-num">02 / Method</p>
+        <h2>What a comparison table cannot do.</h2>
+        <p class="aside">Four things, done on every program, in this order. They are the reason a page here takes forty minutes instead of four.</p>
       </div>
 
       <ol class="rule-list">
         <li>
           <div>
             <h3>Reads the qualifying action, not the headline</h3>
-            <p>“Get $50” is not an offer, it is a summary of an offer. The qualifying action — a first trade, a deposit held for thirty days, a funded margin account — is what decides whether anyone is paid. That sentence is what this desk exists to find.</p>
+            <p>“Get $50” is a headline. The sentence that decides payment is a first trade, a deposit held for thirty days, a funded margin account. That sentence is read first, because it is the one the marketing page is built to bury.</p>
           </div>
         </li>
         <li>
           <div>
             <h3>Puts a date on every claim</h3>
-            <p>Referral terms change without a changelog. Every program here carries the date its terms were last read end to end, and any page with volatile facts ends with what changed and when. When a date is old, the page says so.</p>
+            <p>Referral terms change without a changelog. Each program carries the date its terms were last read end to end, and a page whose date has gone stale says so rather than implying it is current.</p>
           </div>
         </li>
         <li>
           <div>
-            <h3>Names the programs it is not recommending</h3>
-            <p>A queue that only ever says yes is not a queue. Programs the desk has dropped, paused, or been declined by stay visible with the reason, because the reasons are the useful part.</p>
+            <h3>Keeps the programs it dropped</h3>
+            <p>Paused and declined rows stay on the board with the reason attached. A queue that only ever says yes is a brochure, and the reasons are the part worth reading.</p>
           </div>
         </li>
         <li>
           <div>
-            <h3>Keeps the money conversation above the first link</h3>
-            <p>The disclosure sits above the first outbound program link on every page, in a sentence a person would actually say. It is checked by a script before every deploy, so it cannot quietly end up in a footer.</p>
+            <h3>Puts the money above the first link</h3>
+            <p>The disclosure sits above any outbound program link, in words a person would actually use. A script fails the build if a page carries a program link without it.</p>
           </div>
         </li>
       </ol>
@@ -146,27 +158,28 @@
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2>Notes from the desk</h2>
-        <p class="aside">Written while doing the work, not after. Mechanics, not opinions.</p>
+        <p class="section-num">03 / Notes</p>
+        <h2>Written while the work is being done.</h2>
+        <p class="aside">Three notes so far. Mechanics, not opinions, and each one answers a question someone asks before clicking a link or sending an application.</p>
       </div>
 
       <div class="note-grid">
         <article class="note-card">
           <span class="date">28 November 2026</span>
           <h3><a href="notes/affiliate-application-fields/">The five fields every finance affiliate application asks for</a></h3>
-          <p>Two of them stop most applications dead, and neither is about traffic.</p>
+          <p>Two of them stop most applications, and neither one is about traffic.</p>
           <span class="read">4 min read</span>
         </article>
         <article class="note-card">
           <span class="date">27 November 2026</span>
           <h3><a href="notes/clawback-clause/">Read the clawback clause before the payout rate</a></h3>
-          <p>A referral that pays in April can be taken back in July. What to look for in the window.</p>
+          <p>A referral that pays in April can be reversed in July. What the window really covers.</p>
           <span class="read">5 min read</span>
         </article>
         <article class="note-card">
           <span class="date">26 November 2026</span>
           <h3><a href="notes/what-approved-means/">What “approved” actually means</a></h3>
-          <p>Approval is not a tracking link, and a tracking link is not a payment. Three separate gates.</p>
+          <p>Three separate gates sit between an application and money. Most people celebrate at the first one.</p>
           <span class="read">4 min read</span>
         </article>
       </div>
@@ -176,15 +189,16 @@
   <section class="section">
     <div class="wrap split">
       <div>
-        <h2>Where this stands, plainly</h2>
-        <p style="margin-top:18px;">Eight programs are mapped and their applications are written. One is with the provider. None has been approved, so no referral link is live and the desk earns nothing while you read this.</p>
-        <p>The blocker is a single verification step with the affiliate network. Until it clears, the work that can be done without it gets done: the terms reads, the application answers, and this site.</p>
-        <p><a href="about/">More on who runs the desk and how it is built →</a></p>
+        <p class="section-num">04 / Standing</p>
+        <h2 style="margin-top:14px;">Where the desk actually is.</h2>
+        <p style="margin-top:20px;">Eight programs are mapped and their applications written. One is with the provider. None has been approved, so no link is tracked and the desk earns nothing while you read this.</p>
+        <p>The blocker is one verification step with an affiliate network. Until it clears, the work that does not need it gets done: the term reads, the application answers, and this site.</p>
+        <p><a href="about/">Who runs the desk, and how it is built →</a></p>
       </div>
       <div class="callout">
-        <h3>What this site will never contain</h3>
-        <p>Projected earnings. “Passive income” of any kind. Testimonials from people who do not exist. A bonus amount the provider has not published. A rounded-up number pretending to be a measurement.</p>
-        <p>If a claim cannot be dated and sourced, it does not go up.</p>
+        <h3>What will never appear here</h3>
+        <p>Projected earnings. Passive income of any kind. Testimonials from people who do not exist. A bonus a provider has not published. A number with no date and no source.</p>
+        <p>If a claim cannot be dated and checked, it does not go up.</p>
       </div>
     </div>
   </section>
