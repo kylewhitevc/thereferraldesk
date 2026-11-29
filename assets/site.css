@@ -469,7 +469,6 @@ tbody tr:hover td, tbody tr:hover th { background: rgba(235, 230, 217, 0.55); }
 
 .article-head { padding: 72px 0 44px; background: var(--ink); color: #efe9db; border-bottom: 1px solid rgba(239, 233, 219, 0.14); }
 .article-head h1 { color: #f8f5ec; }
-.article-head .dek { color: rgba(239, 233, 219, 0.78); }
 .article-head .eyebrow { color: rgba(239, 233, 219, 0.6); }
 .article-head .eyebrow .num { color: #b9d9c6; }
 .article-head .eyebrow::after { background: rgba(239, 233, 219, 0.22); }
@@ -479,7 +478,7 @@ tbody tr:hover td, tbody tr:hover th { background: rgba(235, 230, 217, 0.55); }
   font-family: var(--display);
   font-size: clamp(1.1rem, 1.6vw, 1.28rem);
   line-height: 1.4;
-  color: var(--ink-2);
+  color: rgba(239, 233, 219, 0.8);
   max-width: 54ch;
   margin-bottom: 24px;
 }
